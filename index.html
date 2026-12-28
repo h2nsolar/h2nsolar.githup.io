@@ -3,79 +3,93 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>H2N SOLAR – الطاقة الشمسية وضخ الماء | دوز قبلي ومدنين</title>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<title>H2N SOLAR – طاقة شمسية، حياة اقتصادية | دوز قبلي ومدنين</title>
+<link href="https://googleapis.com" rel="stylesheet">
 <style>
-:root { --primary: #0f5132; --primary-light: #198754; --accent: #f59e0b; --dark: #1e293b; --light: #f8fafc; --border: #e2e8f0; }
+:root { --primary: #1b9c85; --primary-dark: #137a67; --secondary: #334155; --dark: #1e293b; --light: #f8fafc; --border: #e2e8f0; }
 * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Cairo', sans-serif; }
 body { background-color: var(--light); color: var(--dark); line-height: 1.6; }
-.top-bar { background: var(--dark); color: #fff; font-size: 0.85rem; padding: 8px 5%; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
-header { background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 1000; padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
-.logo { font-size: 1.6rem; font-weight: 800; color: var(--primary); }
-.logo span { color: var(--accent); }
+.num { direction: ltr; unicode-bidi: embed; display: inline-block; font-weight: 800; }
+.top-bar { background: var(--secondary); color: #fff; font-size: 0.85rem; padding: 8px 5%; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+header { background: #fff; box-shadow: 0 2px 12px rgba(0,0,0,0.06); position: sticky; top: 0; z-index: 1000; padding: 12px 5%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; border-bottom: 3px solid var(--primary); }
+.brand-box { display: flex; align-items: center; gap: 10px; }
+.brand-icon { width: 42px; height: 42px; border-radius: 50%; background: var(--primary); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.3rem; font-weight: 900; }
+.logo { font-size: 1.5rem; font-weight: 900; color: var(--primary); line-height: 1.1; }
+.logo small { display: block; font-size: 0.78rem; color: var(--secondary); font-weight: 700; }
 .nav-btns { display: flex; gap: 8px; flex-wrap: wrap; }
-.btn { padding: 9px 16px; border-radius: 8px; font-weight: 700; text-decoration: none; cursor: pointer; border: none; display: inline-flex; align-items: center; gap: 6px; font-size: 0.9rem; }
+.btn { padding: 9px 15px; border-radius: 8px; font-weight: 700; text-decoration: none; cursor: pointer; border: none; display: inline-flex; align-items: center; gap: 6px; font-size: 0.9rem; }
 .btn-primary { background: var(--primary); color: #fff; }
-.btn-accent { background: var(--accent); color: #fff; }
+.btn-dark { background: var(--secondary); color: #fff; }
 .btn-whatsapp { background: #25D366; color: #fff; }
-.hero { background: linear-gradient(135deg, #0f5132 0%, #064e3b 100%); color: #fff; padding: 50px 5%; text-align: center; }
-.promo-badge { background: #ef4444; color: #fff; display: inline-block; padding: 5px 15px; border-radius: 20px; font-weight: 700; font-size: 0.9rem; margin-bottom: 15px; }
-.hero h1 { font-size: 2rem; font-weight: 800; margin-bottom: 15px; line-height: 1.3; }
-.hero p { font-size: 1.05rem; max-width: 780px; margin: 0 auto 20px; opacity: 0.95; }
-.hero-price { font-size: 1.2rem; background: rgba(255,255,255,0.12); display: inline-block; padding: 12px 20px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.25); margin-bottom: 15px; }
-.hero-price strong { color: var(--accent); font-size: 1.45rem; }
-.transport-tag { font-size: 0.95rem; color: #fde68a; margin-bottom: 20px; font-weight: 700; }
-.tabs-container { max-width: 1100px; margin: -25px auto 25px; padding: 0 5%; display: flex; justify-content: center; gap: 12px; }
-.tab-btn { flex: 1; max-width: 350px; padding: 14px; background: #fff; border: 2px solid var(--border); border-radius: 12px; font-size: 1rem; font-weight: 800; cursor: pointer; box-shadow: 0 4px 6px rgba(0,0,0,0.05); color: var(--dark); }
-.tab-btn.active { border-color: var(--accent); background: #fffbeb; color: var(--primary); }
+.hero { background: linear-gradient(135deg, #ffffff 0%, #e6f7f4 100%); color: var(--dark); padding: 45px 5% 55px; text-align: center; border-bottom: 1px solid #ccebe5; }
+.promo-badge { background: var(--primary); color: #fff; display: inline-block; padding: 6px 18px; border-radius: 25px; font-weight: 700; font-size: 0.9rem; margin-bottom: 15px; }
+.hero h1 { font-size: 2.1rem; font-weight: 900; color: var(--secondary); margin-bottom: 10px; line-height: 1.3; }
+.hero h1 span { color: var(--primary); }
+.hero p { font-size: 1.05rem; max-width: 780px; margin: 0 auto 20px; color: #475569; }
+.hero-price { font-size: 1.15rem; background: #fff; display: inline-block; padding: 14px 24px; border-radius: 12px; border: 2px solid var(--primary); margin-bottom: 15px; color: var(--secondary); font-weight: 700; }
+.hero-price .num { color: var(--primary); font-size: 1.4rem; }
+.transport-tag { font-size: 0.95rem; color: var(--primary-dark); margin-bottom: 22px; font-weight: 800; }
+.tabs-container { max-width: 1100px; margin: -26px auto 25px; padding: 0 5%; display: flex; justify-content: center; gap: 12px; position: relative; z-index: 10; }
+.tab-btn { flex: 1; max-width: 360px; padding: 15px; background: #fff; border: 2px solid var(--border); border-radius: 12px; font-size: 1rem; font-weight: 800; cursor: pointer; box-shadow: 0 4px 10px rgba(0,0,0,0.06); color: var(--secondary); }
+.tab-btn.active { border-color: var(--primary); background: var(--primary); color: #fff; }
 .container { max-width: 1100px; margin: 0 auto; padding: 15px 5%; }
 .section-title { text-align: center; margin-bottom: 25px; }
-.section-title h2 { font-size: 1.7rem; color: var(--primary); font-weight: 800; }
+.section-title h2 { font-size: 1.7rem; color: var(--secondary); font-weight: 800; }
 .section-title p { color: #64748b; }
-.region-bar { background: #fff; padding: 15px; border-radius: 12px; border: 1px solid var(--border); margin-bottom: 20px; display: flex; justify-content: center; align-items: center; gap: 12px; flex-wrap: wrap; }
-.region-bar label { font-weight: 800; color: var(--primary); }
-.region-bar select { padding: 8px 12px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 0.9rem; font-weight: 700; }
+.region-bar { background: #fff; padding: 14px 18px; border-radius: 12px; border: 1px solid #ccebe5; margin-bottom: 20px; display: flex; justify-content: center; align-items: center; gap: 12px; flex-wrap: wrap; }
+.region-bar label { font-weight: 800; color: var(--primary-dark); }
+.region-bar select { padding: 8px 14px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 0.92rem; font-weight: 700; color: var(--secondary); }
 .voltage-switch { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; }
-.v-btn { padding: 8px 18px; border-radius: 20px; border: 1px solid var(--primary); background: #fff; color: var(--primary); font-weight: 700; cursor: pointer; }
+.v-btn { padding: 9px 20px; border-radius: 25px; border: 2px solid var(--primary); background: #fff; color: var(--primary); font-weight: 800; cursor: pointer; }
 .v-btn.active { background: var(--primary); color: #fff; }
 .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-bottom: 40px; }
-.card { background: #fff; border-radius: 14px; padding: 22px; border: 1px solid var(--border); box-shadow: 0 4px 12px rgba(0,0,0,0.03); position: relative; display: flex; flex-direction: column; justify-content: space-between; }
-.card-badge { position: absolute; top: 15px; left: 15px; background: #dcfce7; color: var(--primary); padding: 3px 10px; border-radius: 12px; font-size: 0.78rem; font-weight: 700; }
-.card h3 { font-size: 1.4rem; color: var(--dark); margin-bottom: 5px; }
+.card { background: #fff; border-radius: 14px; padding: 22px; border: 1px solid var(--border); border-top: 4px solid var(--primary); box-shadow: 0 4px 12px rgba(0,0,0,0.04); position: relative; display: flex; flex-direction: column; justify-content: space-between; }
+.card-badge { position: absolute; top: 15px; left: 15px; background: #e6f7f4; color: var(--primary-dark); padding: 3px 10px; border-radius: 12px; font-size: 0.78rem; font-weight: 800; }
+.card h3 { font-size: 1.35rem; color: var(--secondary); margin-bottom: 5px; }
 .card .sub { color: #64748b; font-size: 0.9rem; margin-bottom: 10px; }
-.card .price { font-size: 1.7rem; font-weight: 800; color: var(--primary); margin: 8px 0; }
-.card .monthly { font-size: 0.85rem; color: #d97706; font-weight: 700; margin-bottom: 15px; }
+.card .price { font-size: 1.75rem; font-weight: 900; color: var(--primary); margin: 8px 0; direction: ltr; unicode-bidi: embed; text-align: right; }
+.card .monthly { font-size: 0.85rem; color: var(--secondary); font-weight: 700; margin-bottom: 15px; }
 .card ul { list-style: none; margin-bottom: 18px; font-size: 0.88rem; color: #475569; }
 .card ul li { margin-bottom: 6px; }
-.card ul li::before { content: "✔ "; color: var(--primary-light); font-weight: bold; }
+.card ul li::before { content: "✔ "; color: var(--primary); font-weight: bold; }
 .calc-box { background: #fff; border-radius: 16px; padding: 25px; border: 2px solid var(--primary); margin-bottom: 40px; }
 .calc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-bottom: 20px; }
-.form-group label { display: block; font-weight: 700; margin-bottom: 6px; font-size: 0.9rem; }
+.form-group label { display: block; font-weight: 700; margin-bottom: 6px; font-size: 0.9rem; color: var(--secondary); }
 .form-group input, .form-group select { width: 100%; padding: 10px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.95rem; }
-.calc-result { background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 12px; padding: 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; text-align: center; }
-.res-item span { display: block; font-size: 0.85rem; color: #475569; }
-.res-item strong { font-size: 1.3rem; color: var(--primary); }
+.calc-result { background: #e6f7f4; border: 1px solid #b3e6dc; border-radius: 12px; padding: 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; text-align: center; }
+.res-item span { display: block; font-size: 0.85rem; color: var(--secondary); font-weight: 700; }
+.res-item strong { font-size: 1.35rem; color: var(--primary-dark); direction: ltr; unicode-bidi: embed; display: inline-block; }
 .specs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-bottom: 40px; }
-.spec-card { background: #fff; padding: 18px; border-radius: 12px; border-right: 4px solid var(--accent); box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
-.spec-card h4 { color: var(--primary); margin-bottom: 6px; font-size: 1.05rem; }
-.note-box { background: #fffbeb; border: 1px solid #fde68a; color: #92400e; padding: 15px; border-radius: 10px; font-weight: 700; text-align: center; margin-bottom: 25px; }
-footer { background: var(--dark); color: #fff; padding: 40px 5% 20px; }
+.spec-card { background: #fff; padding: 18px; border-radius: 12px; border-right: 4px solid var(--primary); box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+.spec-card h4 { color: var(--primary-dark); margin-bottom: 6px; font-size: 1.05rem; }
+.note-box { background: #fef2f2; border: 1px solid #fecaca; color: #991b1b; padding: 15px; border-radius: 10px; font-weight: 800; text-align: center; margin-bottom: 25px; }
+footer { background: var(--secondary); color: #fff; padding: 40px 5% 20px; border-top: 4px solid var(--primary); }
 .footer-grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 25px; margin-bottom: 25px; }
-.footer-col h4 { color: var(--accent); margin-bottom: 10px; font-size: 1.15rem; }
-.footer-col p, .footer-col a { color: #cbd5e1; text-decoration: none; display: block; margin-bottom: 6px; font-size: 0.92rem; }
-.copyright { text-align: center; border-top: 1px solid #334155; padding-top: 15px; color: #94a3b8; font-size: 0.82rem; }
-.hidden { display: none; }
+.footer-col h4 { color: #5eead4; margin-bottom: 10px; font-size: 1.15rem; }
+.footer-col p, .footer-col a { color: #e2e8f0; text-decoration: none; display: block; margin-bottom: 6px; font-size: 0.92rem; }
+.copyright { text-align: center; border-top: 1px solid #475569; padding-top: 15px; color: #cbd5e1; font-size: 0.82rem; }
+.hidden { display: none !important; }
 @media print { body * { visibility: hidden; } #devis-print-area, #devis-print-area * { visibility: visible; } #devis-print-area { position: absolute; left: 0; top: 0; width: 100%; background: #fff; padding: 20px; color: #000; } }
 </style>
 </head>
 <body>
-<div class="top-bar"><span>📍 المقر: دوز (قبلي) | الفرع: مدنين</span><span>📞 الهاتف: 98 131 397 – 21 900 876 – 75 649 417 – 98 131 398</span></div>
-<header><div class="logo">☀️ H2N <span>SOLAR</span></div><div class="nav-btns"><a href="#calculator" class="btn btn-accent">احسب منظومتك</a><a href="#" onclick="sendWhatsApp('مرحبا H2N SOLAR', 1); return false;" class="btn btn-whatsapp">واتساب 1</a><a href="#" onclick="sendWhatsApp('مرحبا H2N SOLAR', 2); return false;" class="btn btn-whatsapp">واتساب 2</a></div></header>
-<section class="hero"><div class="promo-badge">🔥 H2N SOLAR – المقر: دوز (قبلي) والفرع: مدنين</div><h1>فاتورة الستاغ غالية؟ ولاّ مازوط البير يكلّف؟<br>الشمس تخلّص عليك!</h1><p>نوفّر لك أحدث منظومات الطاقة الشمسية المربوطة بالستاغ (220V و 380V) ومحطات ضخ المياه الفلاحية بأجود الألواح العالمية وهياكل حديدية مغلفنة باللحام.</p><div class="hero-price">منظومات STEG بداية من <strong>7 000 DT</strong> | محطات ضخ الماء بداية من <strong>8 000 DT</strong></div><div class="transport-tag">🚚 التنقل والتركيب مجاني في ولايتي قبلي ومدنين (إضافة 500 DT خارج الولايتين)</div><br><a href="#offers" class="btn btn-accent">اكتشف العروض والأسعار 👇</a></section>
-<div class="tabs-container" id="offers"><button class="tab-btn active" id="tab-steg" onclick="switchTab('steg')">🏠 طاقة شمسية مربوطة بالستاغ (STEG)</button><button class="tab-btn" id="tab-pump" onclick="switchTab('pump')">💧 ضخ الماء للفلاحة والآبار</button></div>
-<div class="container" style="padding-bottom:0;"><div class="region-bar"><label>📍 اختار ولايتك لتحديث السعر النهائي:</label><select id="user-region" onchange="updateRegion()"><option value="local">ولاية قبلي أو ولاية مدنين (بدون مصاريف تنقل إضافية)</option><option value="other">خارج ولايتي قبلي ومدنين (+500 DT مصاريف تنقل)</option></select></div></div><div id="section-steg" class="container">
-<div class="section-title"><h2>منظومات الطاقة الشمسية المربوطة بالستاغ (Clé en main)</h2><p>اختار نوع العداد الكهربائي متاعك (220V أو 380V) وشوف الثمن الكامل شامل التركيب والربط</p></div>
-<div class="voltage-switch"><button class="v-btn active" id="btn-220" onclick="switchVoltage('220')">عداد 220V (Monophasé)</button><button class="v-btn" id="btn-380" onclick="switchVoltage('380')">عداد 380V (Triphasé)</button></div>
+<div class="top-bar"><span>📍 المقر: دوز (قبلي) | الفرع: مدنين</span><span>📞 الهاتف: <span class="num">98131397 - 21900876 - 75649417 - 98131398</span></span></div>
+<header>
+<div class="brand-box"><div class="brand-icon">☀️</div><div class="logo">H2N SOLAR<small>طاقة شمسية، حياة اقتصادية</small></div></div>
+<div class="nav-btns"><a href="#calculator" class="btn btn-primary">احسب منظومتك</a><a href="#" onclick="sendWhatsApp('مرحبا H2N SOLAR', 1); return false;" class="btn btn-whatsapp">واتساب 1</a><a href="#" onclick="sendWhatsApp('مرحبا H2N SOLAR', 2); return false;" class="btn btn-whatsapp">واتساب 2</a></div>
+</header>
+<section class="hero">
+<div class="promo-badge">🔥 H2N SOLAR – المقر: دوز (قبلي) والفرع: مدنين</div>
+<h1>طاقة شمسية، <span>حياة اقتصادية</span><br>حلول متكاملة للمنازل والفلاحة</h1>
+<p>نوفّر لك أحدث منظومات الطاقة الشمسية المربوطة بالستاغ (<span class="num">220V</span> و <span class="num">380V</span>) ومحطات ضخ المياه الفلاحية بأجود الألواح العالمية وهياكل حديدية مغلفنة باللحام.</p>
+<div class="hero-price">منظومات STEG بداية من <span class="num">7 000 DT</span> &nbsp;|&nbsp; محطات ضخ الماء بداية من <span class="num">8 000 DT</span></div>
+<div class="transport-tag">🚚 التنقل والتركيب مجاني في ولايتي قبلي ومدنين (إضافة <span class="num">500 DT</span> خارج الولايتين)</div>
+<a href="#offers" class="btn btn-primary" style="font-size:1.05rem; padding:12px 26px;">اكتشف العروض والأسعار 👇</a>
+</section>
+<div class="tabs-container" id="offers"><button type="button" class="tab-btn active" id="tab-steg" onclick="switchTab('steg')">🏠 طاقة شمسية مربوطة بالستاغ (STEG)</button><button type="button" class="tab-btn" id="tab-pump" onclick="switchTab('pump')">💧 ضخ الماء للفلاحة والآبار</button></div><div class="container" style="padding-bottom:0;"><div class="region-bar"><label>📍 اختار ولايتك لتحديث السعر النهائي:</label><select id="user-region" onchange="updateRegion()"><option value="local">ولاية قبلي أو ولاية مدنين (بدون مصاريف تنقل إضافية)</option><option value="other">خارج ولايتي قبلي ومدنين (+500 DT مصاريف تنقل)</option></select></div></div>
+<div id="section-steg" class="container">
+<div class="section-title"><h2>منظومات الطاقة الشمسية المربوطة بالستاغ (Clé en main)</h2><p>اختار نوع العداد الكهربائي متاعك (<span class="num">220V</span> أو <span class="num">380V</span>) وشوف الثمن الكامل شامل التركيب والربط</p></div>
+<div class="voltage-switch"><button type="button" class="v-btn active" id="btn-220" onclick="switchVoltage('220')">عداد <span class="num">220V</span> (Monophasé)</button><button type="button" class="v-btn" id="btn-380" onclick="switchVoltage('380')">عداد <span class="num">380V</span> (Triphasé)</button></div>
 <div id="grid-220" class="cards-grid"></div>
 <div id="grid-380" class="cards-grid hidden"></div>
 <div class="calc-box" id="calculator">
@@ -93,9 +107,9 @@ footer { background: var(--dark); color: #fff; padding: 40px 5% 20px; }
 <div class="res-item"><span>استرجاع رأس المال</span><strong id="res-roi">5 سنوات</strong></div>
 </div>
 <div style="text-align:center; margin-top:20px; display:flex; justify-content:center; gap:10px; flex-wrap:wrap;">
-<button class="btn btn-primary" onclick="generateDevis()">📄 طباعة Devis PDF</button>
-<button class="btn btn-whatsapp" onclick="sendCalcWhatsApp(1)">💬 واتساب (98131398)</button>
-<button class="btn btn-whatsapp" onclick="sendCalcWhatsApp(2)">💬 واتساب (90214901)</button>
+<button type="button" class="btn btn-dark" onclick="generateDevis()">📄 طباعة Devis PDF</button>
+<button type="button" class="btn btn-whatsapp" onclick="sendCalcWhatsApp(1)">💬 واتساب (<span class="num">98131398</span>)</button>
+<button type="button" class="btn btn-whatsapp" onclick="sendCalcWhatsApp(2)">💬 واتساب (<span class="num">90214901</span>)</button>
 </div>
 </div>
 </div>
@@ -110,17 +124,17 @@ footer { background: var(--dark); color: #fff; padding: 40px 5% 20px; }
 <div class="spec-card"><h4>☀️ ألواح شمسية عالية المردود</h4><p>WAE Solar 710W، Tommatec 600W، و Alfanis 500W بضمان طويل الأمد.</p></div>
 <div class="spec-card"><h4>⚙️ فريتار (Variateur) ذكي</h4><p>INVT، INOMAX، و Veikong مع حماية كاملة للمضخة من الجفاف وارتفاع الجهد.</p></div>
 <div class="spec-card"><h4>🏗️ سيبورات غالفانيزي باللحام</h4><p>هياكل حديدية مغلفنة ومصنعة باللحام المتين لمقاومة الصدأ والرياح.</p></div>
-<div class="spec-card"><h4>🚚 تغطية في كامل الجمهورية</h4><p>التنقل مجاني في قبلي ومدنين (+500 DT خارج الولايتين).</p></div>
+<div class="spec-card"><h4>🚚 تغطية في كامل الجمهورية</h4><p>التنقل مجاني في قبلي ومدنين (+<span class="num">500 DT</span> خارج الولايتين).</p></div>
 </div>
 </div>
 <div id="devis-print-area" class="hidden"></div>
 <footer>
 <div class="footer-grid">
-<div class="footer-col"><h4>H2N SOLAR للطاقة الشمسية</h4><p>📍 المقر: دوز – ولاية قبلي</p><p>📍 الفرع: ولاية مدنين</p><p>🚚 إضافة 500 DT خارج قبلي ومدنين</p></div>
-<div class="footer-col"><h4>أرقام الهاتف</h4><a href="tel:+21698131397">📞 98 131 397</a><a href="tel:+21621900876">📞 21 900 876</a><a href="tel:+21675649417">📞 75 649 417</a><a href="tel:+21698131398">📞 98 131 398</a></div>
-<div class="footer-col"><h4>واتساب</h4><a href="#" onclick="sendWhatsApp('مرحبا H2N SOLAR', 1); return false;">💬 98 131 398</a><a href="#" onclick="sendWhatsApp('مرحبا H2N SOLAR', 2); return false;">💬 90 214 901</a></div>
+<div class="footer-col"><h4>H2N SOLAR للطاقة الشمسية</h4><p>📍 المقر: دوز – ولاية قبلي</p><p>📍 الفرع: ولاية مدنين</p><p>🚚 إضافة <span class="num">500 DT</span> خارج قبلي ومدنين</p></div>
+<div class="footer-col"><h4>أرقام الهاتف</h4><a href="tel:+21698131397">📞 <span class="num">98 131 397</span></a><a href="tel:+21621900876">📞 <span class="num">21 900 876</span></a><a href="tel:+21675649417">📞 <span class="num">75 649 417</span></a><a href="tel:+21698131398">📞 <span class="num">98 131 398</span></a></div>
+<div class="footer-col"><h4>واتساب</h4><a href="#" onclick="sendWhatsApp('مرحبا H2N SOLAR', 1); return false;">💬 <span class="num">98 131 398</span></a><a href="#" onclick="sendWhatsApp('مرحبا H2N SOLAR', 2); return false;">💬 <span class="num">90 214 901</span></a></div>
 </div>
-<div class="copyright">©️ 2026 H2N SOLAR – دوز (قبلي) ومدنين</div>
+<div class="copyright">©️ 2026 H2N SOLAR – طاقة شمسية، حياة اقتصادية | دوز (قبلي) ومدنين</div>
 </footer>
 <script>
 const WA_1 = "21698131398", WA_2 = "21690214901";
@@ -132,14 +146,11 @@ function getRegionLabel(){return document.getElementById('user-region').value===
 function formatPrice(n){return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g," ")+" DT";}
 function renderCards(){
 const ex=getExtraTransport(), rg=getRegionLabel();
-document.getElementById('grid-220').innerHTML=steg220Data.map(i=>`<div class="card"><div><span class="card-badge">220V</span><h3>منظومة ${i.kw}</h3><div class="sub">${i.desc}</div><div class="price">${formatPrice(i.price+ex)}</div><div class="monthly">${ex>0?'شامل +500 DT تنقل':'شامل التركيب في قبلي ومدنين'}</div><ul><li>ألواح WAE / Tommatec / Alfanis</li><li>سيبورات غالفانيزي باللحام</li><li>محوّل Onduleur + حماية AC/DC</li><li>تركيب كامل وملف STEG مشمول</li></ul></div><div style="display:flex;gap:8px;"><button class="btn btn-whatsapp" style="flex:1;justify-content:center;" onclick="sendWhatsApp('طلب منظومة STEG 220V ${i.kw} (${rg}) بثمن ${formatPrice(i.price+ex)}',1)">واتساب</button><button class="btn btn-primary" onclick="printDirectDevis('منظومة STEG 220V - ${i.kw}','${formatPrice(i.price+ex)}','سيبورات غالفانيزي باللحام (${rg})')">PDF</button></div></div>`).join('');
-document.getElementById('grid-380').innerHTML=steg380Data.map(i=>`<div class="card"><div><span class="card-badge">380V</span><h3>منظومة ${i.kw}</h3><div class="sub">${i.desc}</div><div class="price">${formatPrice(i.price+ex)}</div><div class="monthly">${ex>0?'شامل +500 DT تنقل':'شامل التركيب في قبلي ومدنين'}</div><ul><li>ألواح WAE / Tommatec / Alfanis</li><li>سيبورات غالفانيزي باللحام</li><li>محوّل Triphasé + حماية كاملة</li><li>تركيب كامل وملف STEG مشمول</li></ul></div><div style="display:flex;gap:8px;"><button class="btn btn-whatsapp" style="flex:1;justify-content:center;" onclick="sendWhatsApp('طلب منظومة STEG 380V ${i.kw} (${rg}) بثمن ${formatPrice(i.price+ex)}',1)">واتساب</button><button class="btn btn-primary" onclick="printDirectDevis('منظومة STEG 380V - ${i.kw}','${formatPrice(i.price+ex)}','سيبورات غالفانيزي باللحام (${rg})')">PDF</button></div></div>`).join('');
-document.getElementById('grid-pump').innerHTML=pumpData.map(i=>`<div class="card"><div><span class="card-badge" style="background:#dbeafe;color:#1e40af;">ضخ فلاحي 💧</span><h3>مضخة ${i.hp}</h3><div class="sub">مجهزة بـ <strong>${i.kw}</strong></div><div class="price">${formatPrice(i.price+ex)}</div><div class="monthly" style="color:#b91c1c;">* لا يشمل المضخة (${ex>0?'+500 DT تنقل':'قبلي ومدنين'})</div><ul><li>${i.kw} (WAE / Tommatec / Alfanis)</li><li>فريتار INVT / INOMAX / Veikong</li><li>سيبورات غالفانيزي باللحام</li><li>كوابل وحماية + تركيب وتشغيل</li></ul></div><div style="display:flex;gap:8px;"><button class="btn btn-whatsapp" style="flex:1;justify-content:center;" onclick="sendWhatsApp('طلب محطة ضخ ${i.hp} (${i.kw}) - (${rg}) بثمن ${formatPrice(i.price+ex)} بدون مضخة',1)">واتساب</button><button class="btn btn-primary" onclick="printDirectDevis('محطة ضخ ${i.hp} (${i.kw})','${formatPrice(i.price+ex)}','فريتار INVT/INOMAX/Veikong - لا يشمل المضخة (${rg})')">PDF</button></div></div>`).join('');
+document.getElementById('grid-220').innerHTML=steg220Data.map(i=>'<div class="card"><div><span class="card-badge">220V</span><h3>منظومة <span class="num">'+i.kw+'</span></h3><div class="sub">'+i.desc+'</div><div class="price">'+formatPrice(i.price+ex)+'</div><div class="monthly">'+(ex>0?'شامل +500 DT تنقل':'شامل التركيب في قبلي ومدنين')+'</div><ul><li>ألواح WAE / Tommatec / Alfanis</li><li>سيبورات غالفانيزي باللحام</li><li>محوّل Onduleur + حماية AC/DC</li><li>تركيب كامل وملف STEG مشمول</li></ul></div><div style="display:flex;gap:8px;"><button type="button" class="btn btn-whatsapp" style="flex:1;justify-content:center;" onclick="sendWhatsApp(\'طلب منظومة STEG 220V '+i.kw+' ('+rg+') بثمن '+formatPrice(i.price+ex)+'\',1)">واتساب</button><button type="button" class="btn btn-dark" onclick="printDirectDevis(\'منظومة STEG 220V - '+i.kw+'\',\''+formatPrice(i.price+ex)+'\',\'سيبورات غالفانيزي باللحام ('+rg+')\')">PDF</button></div></div>').join('');
+document.getElementById('grid-380').innerHTML=steg380Data.map(i=>'<div class="card"><div><span class="card-badge">380V</span><h3>منظومة <span class="num">'+i.kw+'</span></h3><div class="sub">'+i.desc+'</div><div class="price">'+formatPrice(i.price+ex)+'</div><div class="monthly">'+(ex>0?'شامل +500 DT تنقل':'شامل التركيب في قبلي ومدنين')+'</div><ul><li>ألواح WAE / Tommatec / Alfanis</li><li>سيبورات غالفانيزي باللحام</li><li>محوّل Triphasé + حماية كاملة</li><li>تركيب كامل وملف STEG مشمول</li></ul></div><div style="display:flex;gap:8px;"><button type="button" class="btn btn-whatsapp" style="flex:1;justify-content:center;" onclick="sendWhatsApp(\'طلب منظومة STEG 380V '+i.kw+' ('+rg+') بثمن '+formatPrice(i.price+ex)+'\',1)">واتساب</button><button type="button" class="btn btn-dark" onclick="printDirectDevis(\'منظومة STEG 380V - '+i.kw+'\',\''+formatPrice(i.price+ex)+'\',\'سيبورات غالفانيزي باللحام ('+rg+')\')">PDF</button></div></div>').join('');
+document.getElementById('grid-pump').innerHTML=pumpData.map(i=>'<div class="card"><div><span class="card-badge">ضخ فلاحي 💧</span><h3>مضخة '+i.hp+'</h3><div class="sub">مجهزة بـ <strong>'+i.kw+'</strong></div><div class="price">'+formatPrice(i.price+ex)+'</div><div class="monthly" style="color:#b91c1c;">* لا يشمل المضخة ('+(ex>0?'+500 DT تنقل':'قبلي ومدنين')+')</div><ul><li>'+i.kw+' (WAE / Tommatec / Alfanis)</li><li>فريتار INVT / INOMAX / Veikong</li><li>سيبورات غالفانيزي باللحام</li><li>كوابل وحماية + تركيب وتشغيل</li></ul></div><div style="display:flex;gap:8px;"><button type="button" class="btn btn-whatsapp" style="flex:1;justify-content:center;" onclick="sendWhatsApp(\'طلب محطة ضخ '+i.hp+' ('+i.kw+') - ('+rg+') بثمن '+formatPrice(i.price+ex)+' بدون مضخة\',1)">واتساب</button><button type="button" class="btn btn-dark" onclick="printDirectDevis(\'محطة ضخ '+i.hp+' ('+i.kw+')\',\''+formatPrice(i.price+ex)+'\',\'فريتار INVT/INOMAX/Veikong - لا يشمل المضخة ('+rg+')\')">PDF</button></div></div>').join('');
 }
 function updateRegion(){renderCards();calculateSTEG();}
-function switchTab(t){document.getElementById('tab-steg').classList.toggle('active',t==='steg');document.getElementById('tab-pump').classList.toggle('active',t==='pump');document.getElementById('section-steg').classList.toggle('hidden',t!=='steg');document.getElementById('section-pump').classList.toggle('hidden',t!=='pump');}
-function switchVoltage(v){document.getElementById('btn-220').classList.toggle('active',v==='220');document.getElementById('btn-380').classList.toggle('active',v==='380');document.getElementById('grid-220').classList.toggle('hidden',v!=='220');document.getElementById('grid-380').classList.toggle('hidden',v!=='380');}
-let currentCalc={kw:"3 kW",price:9000,save:1800,roi:"5 سنوات"};
-function calculateSTEG(){
-const b=parseFloat(document.getElementById('bill-amount').value)||0,p=parseInt(document.getElementById('bill-period').value),v=document.getElementById('calc-voltage').value,ex=getExtraTransport(),ann=(b/p)*12,list=v==='220'?steg220Data:steg380Data;
-let s=list[0];
+function switchTab(t){
+document.getElementById('tab-steg').classList.toggle('active',t==='steg');
+document.getElementById('tab-pump').classList.toggle('active',t==='pump');
