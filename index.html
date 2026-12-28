@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>H2N SOLAR - طاقة شمسية، حياة اقتصادية</title>
+<style>
+:root{--g:#149668;--dg:#0e6f4d;--lg:#e8f6f1;--d:#33373a;--t:#555a5e;--bg:#f7f9fa;--w:#fff}
+*{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,-apple-system,sans-serif}
+body{background:var(--bg);color:var(--d);max-width:480px;margin:0 auto;box-shadow:0 0 20px rgba(0,0,0,.05);min-height:100vh;padding-bottom:30px}
+header{background:var(--w);padding:15px 20px;display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--lg);position:sticky;top:0;z-index:100}
+.la{display:flex;align-items:center;gap:10px}
+.li{width:38px;height:38px;background:var(--g);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--w);font-weight:900;font-size:14px}
+.lt h1{font-size:18px;color:var(--g);font-weight:900;line-height:1.1}
+.lt span{font-size:11px;color:var(--d);display:block}
+.ls{background:var(--lg);border-radius:20px;padding:4px;display:flex;gap:4px}
+.lb{border:none;padding:5px 12px;border-radius:16px;font-size:13px;font-weight:700;cursor:pointer;background:transparent;color:var(--d);transition:.3s}
+.lb.active{background:var(--g);color:var(--w)}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:15px 20px 5px}
+.tc{background:var(--w);border:2px solid #e0e4e7;border-radius:14px;padding:12px;text-align:center;cursor:pointer;transition:.3s}
+.tc.active{border-color:var(--g);background:var(--lg)}
+.tc h3{font-size:14px;color:var(--g);margin-bottom:4px}
+.tc p{font-size:11px;color:var(--t)}
+.hero{padding:20px;text-align:center}
+.pb{display:inline-block;background:var(--g);color:var(--w);padding:5px 16px;border-radius:20px;font-size:13px;font-weight:700;margin-bottom:12px}
+.hero h2{font-size:26px;color:var(--d);font-weight:900;line-height:1.3;margin-bottom:10px}
+.hero h2 span{color:var(--g)}
+.hero p{font-size:14px;color:var(--t);line-height:1.6;margin-bottom:10px}
+.ft{background:var(--w);margin:0 20px 20px;padding:15px;border-radius:14px;border-right:4px solid var(--g)}
+[dir="ltr"] .ft{border-right:none;border-left:4px solid var(--g)}
+.fi{display:flex;align-items:center;gap:10px;margin-bottom:8px;font-size:14px;font-weight:600}
+.fi:last-child{margin-bottom:0}
+.ck{background:var(--g);color:var(--w);width:20px;height:20px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0}
+.cb{background:var(--w);margin:0 20px;padding:20px;border-radius:16px;box-shadow:0 4px 15px rgba(20,150,104,.08);border:1px solid var(--lg)}
+.ct{font-size:17px;font-weight:800;color:var(--g);margin-bottom:15px;text-align:center}
+.fg{margin-bottom:15px}
+.fg label{display:block;font-size:13px;font-weight:700;margin-bottom:6px;color:var(--d)}
+.fg input,.fg select{width:100%;padding:12px;border:1.5px solid #d5dce0;border-radius:10px;font-size:15px;outline:none}
+.fg input:focus,.fg select:focus{border-color:var(--g)}
+.rc{background:var(--lg);padding:15px;border-radius:12px;margin-bottom:15px;text-align:center;display:none}
+.rc.show{display:block}
+.rr{display:flex;justify-content:space-between;margin-bottom:8px;font-size:14px;border-bottom:1px dashed #b8dfd1;padding-bottom:6px}
+.rr:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+.rv{font-weight:900;color:var(--dg)}
+.btn{width:100%;background:var(--g);color:var(--w);border:none;padding:15px;border-radius:12px;font-size:16px;font-weight:800;cursor:pointer;box-shadow:0 4px 12px rgba(20,150,104,.3)}
+.btn:hover{background:var(--dg)}
+footer{margin:25px 20px 0;text-align:center;background:var(--d);color:var(--w);padding:18px;border-radius:14px}
+footer p{font-size:13px;margin-bottom:10px;color:#d0d5d8}
+.ph{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.pl{background:var(--g);color:var(--w);text-decoration:none;padding:8px 14px;border-radius:8px;font-weight:700;font-size:14px;direction:ltr}
+</style>
+</head>
+<body>
+<header>
+<div class="la"><div class="li">H2N</div><div class="lt"><h1>H2N SOLAR</h1><span data-i18n="s">طاقة شمسية، حياة اقتصادية</span></div></div>
+<div class="ls"><button class="lb active" onclick="setL('ar')" id="ba">عربي</button><button class="lb" onclick="setL('fr')" id="bf">FR</button></div>
+</header>
+<div class="tabs">
+<div class="tc active" onclick="setT('h')" id="th"><h3 data-i18n="t1">منازل ومحلات</h3><p data-i18n="s1">طاقة شمسية مربوطة بالستاق</p></div>
+<div class="tc" onclick="setT('p')" id="tp"><h3 data-i18n="t2">ضخ الماء بالشمس</h3><p data-i18n="s2">محطات ضخ للآبار والفلاحة</p></div>
+</div>
+<section class="hero">
+<div class="pb" data-i18n="pr">عروض حصرية وأسعار تنافسية</div>
+<h2 id="ht">فاتورة الستاق غالية؟<br><span>الشمس تخلّصها عليك</span></h2>
+<p id="hd">منظومة شمسية متكاملة (Clé en main) مع دراسة مجانية وتركيب مضمون لتقليص فاتورتك بنسبة تصل إلى 90%.</p>
+</section>
+<div class="ft">
+<div class="fi"><span class="ck">✓</span> <span data-i18n="f1">حلول متكاملة للمنازل والشركات والفلاحة</span></div>
+<div class="fi"><span class="ck">✓</span> <span data-i18n="f2">تركيب مضمون وصيانة مضمونة</span></div>
+<div class="fi"><span class="ck">✓</span> <span data-i18n="f3">أسعار تنافسية وعروض حصرية</span></div>
+</div>
+<div class="cb">
+<div class="ct" data-i18n="ct">احسب منظومتك مجاناً الآن</div>
+<div id="hi" class="fg"><label data-i18n="bl">معدل فاتورة الستاق كل شهرين (بالدينار DT):</label><input type="number" id="bi" placeholder="مثال: 350" oninput="calcH()"></div>
+<div id="pi" class="fg" style="display:none"><label data-i18n="pl">اختر قوة المضخة (بالحصان CV):</label><select id="ps" onchange="calcP()"><option value="">-- اختر قوة المضخة --</option><option value="3">3 CV (2.2 kW)</option><option value="5.5">5.5 CV (4 kW)</option><option value="7.5">7.5 CV (5.5 kW)</option><option value="10">10 CV (7.5 kW)</option><option value="15">15 CV (11 kW)</option><option value="20">20 CV (15 kW)</option></select></div>
+<div class="rc" id="rc">
+<div class="rr"><span data-i18n="rp">قدرة المنظومة المقترحة:</span><span class="rv" id="rk">-</span></div>
+<div class="rr"><span data-i18n="rn">عدد الألواح التقريبي (550W):</span><span class="rv" id="rn">-</span></div>
+</div>
+<div class="fg"><label data-i18n="nl">الاسم واللقب:</label><input type="text" id="cn" placeholder="أدخل اسمك"></div>
+<div class="fg"><label data-i18n="cl">الولاية / المنطقة:</label><input type="text" id="cc" placeholder="مثال: دوز، قبلي، مدنين..."></div>
+<button class="btn" onclick="sendWA()" data-i18n="bt">اطلب عرض سعر مجاني عبر واتساب</button>
+</div>
+<footer>
+<p data-i18n="fx">للاستفسار المباشر اتصل بنا على الأرقام التالية:</p>
+<div class="ph"><a href="tel:90214901" class="pl">📞 90 214 901</a><a href="tel:98131398" class="pl">📞 98 131 398</a></div>
+</footer><script>
+let L='ar',T='h',S='';
+const tr={ar:{s:"طاقة شمسية، حياة اقتصادية",t1:"منازل ومحلات",s1:"طاقة شمسية مربوطة بالستاق",t2:"ضخ الماء بالشمس",s2:"محطات ضخ للآبار والفلاحة",pr:"عروض حصرية وأسعار تنافسية",ht1:"فاتورة الستاق غالية؟<br><span>الشمس تخلّصها عليك</span>",hd1:"منظومة شمسية متكاملة (Clé en main) مع دراسة مجانية وتركيب مضمون لتقليص فاتورتك بنسبة تصل إلى 90%.",ht2:"اسقِ أرضك مجاناً<br><span>بأقوى محطات الضخ الشمسي</span>",hd2:"تجهيز كامل للآبار والمشاريع الفلاحية بألواح عالية الكفاءة ومضخات تشتغل بأعلى مردودية طوال اليوم.",f1:"حلول متكاملة للمنازل والشركات والفلاحة",f2:"تركيب مضمون وصيانة مضمونة",f3:"أسعار تنافسية وعروض حصرية",ct:"احسب منظومتك مجاناً الآن",bl:"معدل فاتورة الستاق كل شهرين (بالدينار DT):",pl:"اختر قوة المضخة (بالحصان CV):",rp:"قدرة المنظومة المقترحة:",rn:"عدد الألواح التقريبي (550W):",nl:"الاسم واللقب:",cl:"الولاية / المنطقة:",bt:"اطلب عرض سعر مجاني عبر واتساب",fx:"للاستفسار المباشر اتصل بنا على الأرقام التالية:"},fr:{s:"Énergie solaire, vie économique",t1:"Maisons & Locaux",s1:"Solaire raccordé STEG",t2:"Pompage Solaire",s2:"Stations agricoles & puits",pr:"Offres exclusives & prix compétitifs",ht1:"Facture STEG élevée ?<br><span>Le soleil paie pour vous</span>",hd1:"Installation solaire complète clé en main avec étude gratuite pour réduire votre facture jusqu'à 90%.",ht2:"Irriguez gratuitement<br><span>avec le pompage solaire</span>",hd2:"Équipement complet pour puits et projets agricoles avec des panneaux et variateurs haute performance.",f1:"Solutions complètes : maisons, entreprises & agriculture",f2:"Installation et maintenance garanties",f3:"Prix compétitifs et offres exclusives",ct:"Estimez votre installation gratuitement",bl:"Moyenne facture STEG / 2 mois (en DT) :",pl:"Puissance de la pompe (en CV) :",rp:"Puissance suggérée :",rn:"Nombre de panneaux (550W) :",nl:"Nom et Prénom :",cl:"Gouvernorat / Ville :",bt:"Demander un devis gratuit sur WhatsApp",fx:"Pour plus d'informations, appelez-nous :"}};
+function setL(l){L=l;document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';document.getElementById('ba').classList.toggle('active',l==='ar');document.getElementById('bf').classList.toggle('active',l==='fr');document.querySelectorAll('[data-i18n]').forEach(e=>{let k=e.getAttribute('data-i18n');if(tr[l][k])e.innerHTML=tr[l][k]});upH()}
+function setT(t){T=t;document.getElementById('th').classList.toggle('active',t==='h');document.getElementById('tp').classList.toggle('active',t==='p');document.getElementById('hi').style.display=t==='h'?'block':'none';document.getElementById('pi').style.display=t==='p'?'block':'none';document.getElementById('rc').classList.remove('show');S='';upH()}
+function upH(){document.getElementById('ht').innerHTML=T==='h'?tr[L].ht1:tr[L].ht2;document.getElementById('hd').innerHTML=T==='h'?tr[L].hd1:tr[L].hd2}
+function calcH(){let b=parseFloat(document.getElementById('bi').value),r=document.getElementById('rc');if(!b||b<50){r.classList.remove('show');return}let k=Math.max(2,Math.round((b/110)*10)/10),p=Math.ceil((k*1000)/550);document.getElementById('rk').innerText=k+" kWc";document.getElementById('rn').innerText=p+(L==='ar'?" ألواح":" panneaux");r.classList.add('show');S=`منزل (STEG) | الفاتورة: ${b} DT | القدرة: ${k} kWc (${p} ألواح)`}
+function calcP(){let c=parseFloat(document.getElementById('ps').value),r=document.getElementById('rc');if(!c){r.classList.remove('show');return}let k=Math.round((c*0.736*1.45)*10)/10,p=Math.ceil((k*1000)/550);document.getElementById('rk').innerText=k+" kWc";document.getElementById('rn').innerText=p+(L==='ar'?" لوح":" panneaux");r.classList.add('show');S=`ضخ ماء | المضخة: ${c} CV | الألواح: ${k} kWc (${p} لوح)`}
+function sendWA(){let n=document.getElementById('cn').value.trim(),c=document.getElementById('cc').value.trim(),m="مرحباً H2N SOLAR، أرغب في عرض سعر:\n";if(n)m+=`- الاسم: ${n}\n`;if(c)m+=`- المنطقة: ${c}\n`;m+=S?`- التفاصيل: ${S}`:`- الخدمة: ${T==='h'?'منظومة منزلية':'ضخ ماء بالشمس'}`;window.open("https:"+"https://wa.me"+encodeURIComponent(m),'_blank')}
+</script>
+</body>
+</html>
