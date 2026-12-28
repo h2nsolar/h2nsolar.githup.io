@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>H2N SOLAR – طاقة شمسية، حياة اقتصادية | دوز قبلي ومدنين</title>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://googleapis.com" rel="stylesheet">
 <style>
 :root { --primary: #1b9c85; --primary-dark: #137a67; --secondary: #334155; --dark: #1e293b; --light: #f8fafc; --border: #e2e8f0; }
 * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Cairo', sans-serif; }
@@ -73,11 +73,18 @@ footer { background: var(--secondary); color: #fff; padding: 40px 5% 20px; borde
 </style>
 </head>
 <body>
+
 <div class="top-bar"><span>📍 المقر: دوز (قبلي) | الفرع: مدنين</span><span>📞 الهاتف: <span class="num">98131397 - 21900876 - 75649417 - 98131398</span></span></div>
+
 <header>
 <div class="brand-box"><div class="brand-icon">☀️</div><div class="logo">H2N SOLAR<small>طاقة شمسية، حياة اقتصادية</small></div></div>
-<div class="nav-btns"><a href="#calculator" class="btn btn-primary">احسب منظومتك</a><a href="#" onclick="sendWhatsApp('مرحبا H2N SOLAR', 1); return false;" class="btn btn-whatsapp">واتساب 1</a><a href="#" onclick="sendWhatsApp('مرحبا H2N SOLAR', 2); return false;" class="btn btn-whatsapp">واتساب 2</a></div>
+<div class="nav-btns">
+<a href="#calculator" class="btn btn-primary">احسب منظومتك</a>
+<a href="https://wa.me" target="_blank" class="btn btn-whatsapp">واتساب 1</a>
+<a href="https://wa.me" target="_blank" class="btn btn-whatsapp">واتساب 2</a>
+</div>
 </header>
+
 <section class="hero">
 <div class="promo-badge">🔥 H2N SOLAR – المقر: دوز (قبلي) والفرع: مدنين</div>
 <h1>طاقة شمسية، <span>حياة اقتصادية</span><br>حلول متكاملة للمنازل والفلاحة</h1>
@@ -86,66 +93,6 @@ footer { background: var(--secondary); color: #fff; padding: 40px 5% 20px; borde
 <div class="transport-tag">🚚 التنقل والتركيب مجاني في ولايتي قبلي ومدنين (إضافة <span class="num">500 DT</span> خارج الولايتين)</div>
 <a href="#offers" class="btn btn-primary" style="font-size:1.05rem; padding:12px 26px;">اكتشف العروض والأسعار 👇</a>
 </section>
-<div class="tabs-container" id="offers"><button type="button" class="tab-btn active" id="tab-steg" onclick="switchTab('steg')">🏠 طاقة شمسية مربوطة بالستاغ (STEG)</button><button type="button" class="tab-btn" id="tab-pump" onclick="switchTab('pump')">💧 ضخ الماء للفلاحة والآبار</button></div> <div class="container" style="padding-bottom:0;"><div class="region-bar"><label>📍 اختار ولايتك لتحديث السعر النهائي:</label><select id="user-region" onchange="updateRegion()"><option value="local">ولاية قبلي أو ولاية مدنين (بدون مصاريف تنقل إضافية)</option><option value="other">خارج ولايتي قبلي ومدنين (+500 DT مصاريف تنقل)</option></select></div></div>
-<div id="section-steg" class="container">
-<div class="section-title"><h2>منظومات الطاقة الشمسية المربوطة بالستاغ (Clé en main)</h2><p>اختار نوع العداد الكهربائي متاعك (<span class="num">220V</span> أو <span class="num">380V</span>) وشوف الثمن الكامل شامل التركيب والربط</p></div>
-<div class="voltage-switch"><button type="button" class="v-btn active" id="btn-220" onclick="switchVoltage('220')">عداد <span class="num">220V</span> (Monophasé)</button><button type="button" class="v-btn" id="btn-380" onclick="switchVoltage('380')">عداد <span class="num">380V</span> (Triphasé)</button></div>
-<div id="grid-220" class="cards-grid"></div>
-<div id="grid-380" class="cards-grid hidden"></div>
-<div class="calc-box" id="calculator">
-<div class="section-title"><h2>احسب منظومتك في 30 ثانية ⏱️</h2><p>أدخل قيمة فاتورة الستاغ الحالية لمعرفة المنظومة المناسبة وثمنها</p></div>
-<div class="calc-grid">
-<div class="form-group"><label>1. مبلغ فاتورة الستاغ (DT):</label><input type="number" id="bill-amount" value="300" min="50" oninput="calculateSTEG()"></div>
-<div class="form-group"><label>2. الفاتورة هذه متاع قدّاش؟</label><select id="bill-period" onchange="calculateSTEG()"><option value="2">شهرين (2 أشهر)</option><option value="1">شهر واحد</option><option value="4">4 أشهر</option><option value="12">سنة كاملة</option></select></div>
-<div class="form-group"><label>3. نوع الربط الكهربائي:</label><select id="calc-voltage" onchange="calculateSTEG()"><option value="220">220V (منزلي عادي)</option><option value="380">380V (قوة كبيرة / تجاري)</option></select></div>
-<div class="form-group"><label>4. نوع الألواح:</label><select id="panel-brand"><option value="WAE Solar 710W">WAE Solar 710W</option><option value="Tommatec 600W">Tommatec 600W</option><option value="Alfanis 500W">Alfanis 500W</option></select></div>
-<div class="form-group"><label>5. نوع الأونديلار (Onduleur):</label><select id="inverter-brand"><option value="Solax">Solax</option><option value="Sunways">Sunways</option><option value="Senergie">Senergie</option></select></div>
-</div>
-<div class="calc-result">
-<div class="res-item"><span>القدرة المقترحة</span><strong id="res-kw">3 kW</strong></div>
-<div class="res-item"><span>الثمن الإجمالي</span><strong id="res-price">9 000 DT</strong></div>
-<div class="res-item"><span>التوفير السنوي</span><strong id="res-save">1 800 DT</strong></div>
-<div class="res-item"><span>استرجاع رأس المال</span><strong id="res-roi">5 سنوات</strong></div>
-</div>
-<div style="text-align:center; margin-top:20px; display:flex; justify-content:center; gap:10px; flex-wrap:wrap;">
-<button type="button" class="btn btn-dark" onclick="generateDevis()">📄 طباعة Devis PDF</button>
-<button type="button" class="btn btn-whatsapp" onclick="sendCalcWhatsApp(1)">💬 واتساب (<span class="num">98131398</span>)</button>
-<button type="button" class="btn btn-whatsapp" onclick="sendCalcWhatsApp(2)">💬 واتساب (<span class="num">90214901</span>)</button>
-</div>
-</div>
-</div>
-<div id="section-pump" class="container hidden">
-<div class="section-title"><h2>محطات ضخ الماء بالطاقة الشمسية للآبار والفلاحة 💧</h2><p>حلول متكاملة لتشغيل مضخات الآبار بكفاءة عالية طوال النهار بدون مازوط</p></div>
-<div class="note-box">⚠️ تنبيه هام: جميع الأسعار المعروضة تشمل الألواح، الفريتار، السيبورات المغلفنة باللحام، الكوابل والتركيب — <u>هذا الثمن لا يشمل المضخة</u>.</div>
-<div id="grid-pump" class="cards-grid"></div>
-</div>
-<div class="container">
-<div class="section-title"><h2>شنوّة فيها منظومتك مع H2N SOLAR؟ 🛠️</h2></div>
-<div class="specs-grid">
-<div class="spec-card"><h4>☀️ ألواح شمسية عالية المردود</h4><p>WAE Solar 710W، Tommatec 600W، و Alfanis 500W بضمان طويل الأمد.</p></div>
-<div class="spec-card"><h4>⚡ أونديلار (Onduleur) عالمي للستاغ</h4><p>نعتمد أجود الماركات العالمية المربوطة بالشبكة: <strong>Solax</strong>، <strong>Sunways</strong>، و <strong>Senergie</strong>.</p></div>
-<div class="spec-card"><h4>⚙️ فريتار (Variateur) ذكي للآبار</h4><p>INVT، INOMAX، و Veikong مع حماية كاملة للمضخة من الجفاف وارتفاع الجهد.</p></div>
-<div class="spec-card"><h4>🏗️ سيبورات غالفانيزي باللحام</h4><p>هياكل حديدية مغلفنة ومصنعة باللحام المتين لمقاومة الصدأ والرياح في قبلي ومدنين.</p></div>
-</div>
-</div>
-<div id="devis-print-area" class="hidden"></div>
-<footer>
-<div class="footer-grid">
-<div class="footer-col"><h4>H2N SOLAR للطاقة الشمسية</h4><p>📍 المقر: دوز – ولاية قبلي</p><p>📍 الفرع: ولاية مدنين</p><p>🚚 إضافة <span class="num">500 DT</span> خارج قبلي ومدنين</p></div>
-<div class="footer-col"><h4>أرقام الهاتف</h4><a href="tel:+21698131397">📞 <span class="num">98 131 397</span></a><a href="tel:+21621900876">📞 <span class="num">21 900 876</span></a><a href="tel:+21675649417">📞 <span class="num">75 649 417</span></a><a href="tel:+21698131398">📞 <span class="num">98 131 398</span></a></div>
-<div class="footer-col"><h4>واتساب</h4><a href="#" onclick="sendWhatsApp('مرحبا H2N SOLAR', 1); return false;">💬 <span class="num">98 131 398</span></a><a href="#" onclick="sendWhatsApp('مرحبا H2N SOLAR', 2); return false;">💬 <span class="num">90 214 901</span></a></div>
-</div>
-<div class="copyright">©️ 2026 H2N SOLAR – طاقة شمسية، حياة اقتصادية | دوز (قبلي) ومدنين</div>
-</footer>
-<script>
-const WA_1 = "21698131398", WA_2 = "21690214901";
-const steg220Data = [{kw:"2 kW",price:7000,desc:"مناسب للاستهلاك المنزلي الصغير"},{kw:"3 kW",price:9000,desc:"الأكثر طلباً للمنازل المتوسطة"},{kw:"4 kWe",price:10000,desc:"يغطي مكيفين وتجهيزات المنزل"},{kw:"5 kW",price:12000,desc:"راحة تامة واستهلاك عائلي مرتفع"},{kw:"6 kW",price:13500,desc:"أقصى قدرة لعداد 220V المنزلي"}];
-const steg380Data = [{kw:"6 kW (380V)",price:14500,desc:"منظومة ثلاثية الأطوار للمنازل الكبيرة"},{kw:"8 kW (380V)",price:19000,desc:"مناسب للفيلات والورشات الصغيرة"},{kw:"10 kW (380V)",price:22000,desc:"تغطية ممتازة للمحلات والمخازن"},{kw:"15 kW (380V)",price:33000,desc:"للمشاريع التجارية ومخازن التبريد"},{kw:"20 kW (380V)",price:44000,desc:"قدرة عالية للمصانع والمشاريع الكبرى"}];
-const pumpData = [{hp:"4 حصان (4 CV)",kw:"6 كيلوواط ألواح",price:8000},{hp:"5.5 حصان (5.5 CV)",kw:"8.5 كيلوواط ألواح",price:9500},{hp:"7.5 حصان (7.5 CV)",kw:"10 كيلوواط ألواح",price:14000},{hp:"10 حصان (10 CV)",kw:"15 كيلوواط ألواح",price:16000},{hp:"12.5 حصان (12.5 CV)",kw:"16.5 كيلوواط ألواح",price:18000},{hp:"15 حصان (15 CV)",kw:"20 كيلوواط ألواح",price:23000},{hp:"20 حصان (20 CV)",kw:"25 كيلوواط ألواح",price:29000}];
-function getExtraTransport(){return document.getElementById('user-region').value==='other'?500:0;}
-function getRegionLabel(){return document.getElementById('user-region').value==='other'?'خارج قبلي ومدنين (+500 DT تنقل)':'داخل ولاية قبلي أو مدنين';}
-function formatPrice(n){return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g," ")+" DT";}
-function renderCards(){
-const ex=getExtraTransport(), rg=getRegionLabel();
-document.getElementById('grid-220').innerHTML=steg220Data.map(i=>'<div class="card"><div><span class="card-badge">220V</span><h3>منظومة <span class="num">'+i.kw+'</span></h3><div class="sub">'+i.desc+'</div><div class="price">'+formatPrice(i.price+ex)+'</div><div class="monthly">'+(ex>0?'شامل +500 DT تنقل':'شامل التركيب في قبلي ومدنين')+'</div><ul><li>ألواح WAE / Tommatec / Alfanis</li><li>أونديلار Solax / Sunways / Senergie</li><li>سيبورات غالفانيزي باللحام</li><li>حماية AC/DC وملف STEG مشمول</li></ul></div><div style="display:flex;gap:8px;"><button type="button" class="btn btn-whatsapp" style="flex:1;justify-content:center;" onclick="sendWhatsApp(\'طلب منظومة STEG 220V '+i.kw+' ('+rg+') بثمن '+formatPrice(i.price+ex)+'\',1)">واتساب</button><button type="button" class="btn btn-dark" onclick="printDirectDevis(\'منظومة STEG 220V - '+i.kw+'\',\''+formatPrice(i.price+ex)+'\',\'أونديلار Solax/Sunways/Senergie + سيبورات غالفانيزي باللحام ('+rg+')\')">PDF</button></div></div>').join('');
-document.getElementById('grid-380').innerHTML=steg380Data.map(i=>'<div class="card"><div><span class="card-badge">380V</span><h3>منظومة <span class="num">'+i.kw+'</span></h3><div class="sub">'+i.desc+'</div><div class="price">'+formatPrice(i.price+ex)+'</div><div class="monthly">'+(ex>0?'شامل +500 DT تنقل':'شامل التركيب في قبلي ومدنين')+'</div><ul><li>ألواح WAE / Tommatec / Alfanis</li><li>أونديلار Solax / Sunways / Senergie</li><li>سيبورات غالفانيزي باللحام</li><li>حماية كاملة وملف STEG مشمول</li></ul></div><div style="display:flex;gap:8px;"><button type="button" class="btn btn-whatsapp" style="flex:1;justify-content:center;" onclick="sendWhatsApp(\'طلب منظومة STEG 380V '+i.kw+' ('+rg+') بثمن '+formatPrice(i.price+ex)+'\',1)">واتساب</button><button type="button" class="btn btn-dark" onclick="printDirectDevis(\'منظومة STEG 380V - '+i.kw+'\',\''+formatPrice(i.price+ex)+'\',\'أونديلار Solax/Sunways/Senergie + سيبورات غالفانيزي باللحام ('+rg+')\')">PDF</button></div></div>').join('');
+
+<div class="tabs-container" id="offers">
+<button type="button" class="tab-btn active" id="tab-steg" onclick="document.getElementById('section-steg').classList.remove('hidden');document.getElementById('section-pump').classList.add('hidden');this.classList.add('active');document.getElementById('tab-pump').classList.remove('active');">🏠 طاقة شمسية مربوطة بالستاغ (STEG)</button>
